@@ -1055,7 +1055,7 @@
 											"parentStyle": true,
 											"left": 445,
 											"top": 311,
-											"width": 54.44091796875,
+											"width": 83.0244140625,
 											"height": 13,
 											"text": "Emprunt"
 										},
@@ -1089,7 +1089,7 @@
 									"parentStyle": true,
 									"left": 440,
 									"top": 304,
-									"width": 64.44091796875,
+									"width": 93.0244140625,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGiqJfvjI6G8Sg="
@@ -1113,12 +1113,32 @@
 									"model": {
 										"$ref": "AAAAAAGiqJfvjI6CwH4="
 									},
+									"subViews": [
+										{
+											"_type": "UMLAttributeView",
+											"_id": "AAAAAAGiqJ7r5o9GI2k=",
+											"_parent": {
+												"$ref": "AAAAAAGiqJfvjY6K1TM="
+											},
+											"model": {
+												"$ref": "AAAAAAGiqJ7r2o9D7QY="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 445,
+											"top": 334,
+											"width": 83.0244140625,
+											"height": 13,
+											"text": "+dateEmprunt",
+											"horizontalAlignment": 0
+										}
+									],
 									"font": "Arial;13;0",
 									"parentStyle": true,
 									"left": 440,
 									"top": 329,
-									"width": 64.44091796875,
-									"height": 10
+									"width": 93.0244140625,
+									"height": 23
 								},
 								{
 									"_type": "UMLOperationCompartmentView",
@@ -1132,8 +1152,8 @@
 									"font": "Arial;13;0",
 									"parentStyle": true,
 									"left": 440,
-									"top": 339,
-									"width": 64.44091796875,
+									"top": 352,
+									"width": 93.0244140625,
 									"height": 10
 								},
 								{
@@ -1172,8 +1192,8 @@
 							"containerChangeable": true,
 							"left": 440,
 							"top": 304,
-							"width": 63.44091796875,
-							"height": 45,
+							"width": 92.0244140625,
+							"height": 58,
 							"nameCompartment": {
 								"$ref": "AAAAAAGiqJfvjI6FDBY="
 							},
@@ -1296,7 +1316,18 @@
 					"_parent": {
 						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
 					},
-					"name": "Emprunt"
+					"name": "Emprunt",
+					"attributes": [
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGiqJ7r2o9D7QY=",
+							"_parent": {
+								"$ref": "AAAAAAGiqJfvjI6CwH4="
+							},
+							"name": "dateEmprunt",
+							"type": ""
+						}
+					]
 				}
 			]
 		},
